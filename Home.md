@@ -6,7 +6,7 @@ Link is library for making fast webapps with C++.
 Link is very fast, multithreaded, easy to use, and has many built-in tools.
 
 ## How do I install it?
-Go to the installation page and follow the instructions.
+Go to the [installation](https://github.com/N11Software/Link/wiki/Installation) page and follow the instructions.
 
 ## How do I build it?
 Instructions are listed in the build page.
